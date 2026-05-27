@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" role="img" aria-labelledby="titulo descripcion">
+    <title id="titulo">Trofeo mundial</title>
+    <desc id="descripcion">Ilustracion simple de un trofeo dorado de futbol.</desc>
+    <defs>
+        <linearGradient id="oro" x1="35" y1="18" x2="190" y2="260" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff1a8"/>
+            <stop offset="0.38" stop-color="#d9a441"/>
+            <stop offset="0.72" stop-color="#a86119"/>
+            <stop offset="1" stop-color="#f4c75e"/>
+        </linearGradient>
+        <linearGradient id="verde" x1="63" y1="245" x2="158" y2="294" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#0f5f3f"/>
+            <stop offset="1" stop-color="#071f18"/>
+        </linearGradient>
+    </defs>
+    <path d="M71 246h78l12 38H59z" fill="url(#verde)"/>
+    <path d="M52 284h116l9 12H43z" fill="#d9a441"/>
+    <path d="M89 204c0 23-9 33-24 45h91c-16-12-25-22-25-45z" fill="url(#oro)"/>
+    <path d="M72 70c-19 14-33 34-36 57-3 29 14 55 43 62 4 1 7-3 5-7-7-17-7-38 0-59 6-18 18-34 33-44 6-4 5-13-2-16-14-6-30-3-43 7z" fill="url(#oro)"/>
+    <path d="M148 70c19 14 33 34 36 57 3 29-14 55-43 62-4 1-7-3-5-7 7-17 7-38 0-59-6-18-18-34-33-44-6-4-5-13 2-16 14-6 30-3 43 7z" fill="url(#oro)"/>
+    <path d="M82 27c13-18 43-18 56 0 15 19 19 47 14 79-5 37-23 72-42 96-19-24-37-59-42-96-5-32-1-60 14-79z" fill="url(#oro)"/>
+    <path d="M88 53c14 8 31 8 45 0 8 21 6 48-4 79-5 14-11 28-19 40-8-12-14-26-19-40-10-31-12-58-3-79z" fill="#f7d46f" opacity=".45"/>
+    <path d="M74 148c10 7 21 11 33 12M145 148c-10 7-21 11-33 12M94 214h32" fill="none" stroke="#7a4e0f" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+</svg>
