@@ -87,13 +87,12 @@ Para la instalación del código en un site de infinityfree, descargar el códig
 1. Comprimir el contenido de la carpeta en un archivo ".zip" y cargarlo en la carpeta htdocs de infinityfree.
 2. Crear una base de datos MySQL desde el panel de InfinityFree.
 3. Importar el archivo "tincopa_sergio.sql" desde phpMyAdmin.
-4. Copiar "config/conexion.ejemplo.php", renombrarlo como "config/conexion.php" y editarlo con los datos reales del hosting:
+4. Copiar "config/conexion.ejemplo.php", renombrarlo como "config/conexion.php" y editarlo con los datos reales del hosting (incluidos en la entrega de la solución):
 
 $servidor = "sqlXXX.infinityfree.com";
 $usuario = "if0_XXXX";
 $password = "password_del_panel";
 $base_datos = "if0_XXXX_nombrebd";
 
-Si phpMyAdmin no permite ejecutar "CREATE DATABASE", se puede importar el archivo ".sql" dentro de la base creada desde el panel y quitar las primeras lineas "CREATE DATABASE" y "USE".
-
 ## URL online
+https://stincopa-utn.infinityfreeapp.com/index.php?seccion=inicio
